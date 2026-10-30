@@ -1,0 +1,8 @@
+/**:
+  ros__parameters:
+    platform_height: 1.0
+    platform_width: 2.0
+    platform_length: 3.0
+    wheel_radius: 1.0
+    wheel_width: 0.25
+    caster_radius: 0.25
