@@ -1,0 +1,86 @@
+<robot name="diff_drive_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <!-- Get the path to the yaml file relative to the package -->
+    <!-- config.yaml should have been installed in setup.py -->
+    <xacro:arg name="config" default="physical.yaml"/>
+    <xacro:property name="yaml_file" value="$(find diff_drive)/config/$(arg config)" />
+    <xacro:include filename="$(find diff_drive)/urdf/macros.xacro"/>
+
+    <!-- load values from yaml file which are stored in a dictionary called props-->
+    <xacro:property name="props" value="${xacro.load_yaml(yaml_file)['/**']['ros__parameters']}" />
+
+    <!-- access an individual variable -->
+    <xacro:property name="platform_height"  value="${props['platform_height']}" />
+    <xacro:property name="platform_width"  value="${props['platform_width']}" />
+    <xacro:property name="platform_length"  value="${props['platform_length']}" />
+    <xacro:property name="wheel_radius"  value="${props['wheel_radius']}" />
+    <xacro:property name="wheel_width"  value="${props['wheel_width']}" />
+    <xacro:property name="caster_radius"  value="${props['caster_radius']}" />
+
+    <material name="red">
+        <color rgba="0.8118 0.0824 0.2157 1"/>
+    </material>
+    <material name="gray">
+        <color rgba="0.8 0.8 0.8 1"/>
+    </material>
+
+    <link name="base_link">     
+        <visual>
+            <origin xyz="0 0 ${wheel_radius/2 + platform_height/2}"/>
+            <geometry>
+                <box size="${platform_length} ${platform_width} ${platform_height}"/>
+            </geometry>
+            <color name="red"/>
+        </visual>
+        <collision>
+            <origin xyz="0 0 ${wheel_radius/2 + platform_height/2}"/>
+            <geometry>
+                <box size="${platform_length} ${platform_width} ${platform_height}"/>
+            </geometry>
+        </collision>
+    </link>
+
+    <link name="wheel_left">
+        <xacro:cylinder radius="${wheel_radius}" length="${wheel_width}" color="gray"/>
+    </link>
+
+    <link name="wheel_right">
+        <xacro:cylinder radius="${wheel_radius}" length="${wheel_width}" color="gray"/>
+    </link>
+
+    <link name="caster_top">
+        <xacro:sphere radius="${caster_radius}" color="gray"/>
+    </link>
+
+    <link name="caster_bottom">
+        <xacro:sphere radius="${caster_radius}" color="gray"/>
+    </link>
+
+
+    <joint name="base_to_top_caster" type="fixed">
+        <parent link="base_link"/>
+        <child link="caster_top"/>
+        <origin xyz="${-platform_length/2 + 1.5*caster_radius} 0 ${platform_height + 3*caster_radius}"/>
+    </joint>
+
+    <joint name="base_to_bottom_caster" type="fixed">
+        <parent link="base_link"/>
+        <child link="caster_bottom"/>
+        <origin xyz="${-platform_length/2 + 1.5*caster_radius} 0 ${caster_radius}"/>
+    </joint>
+
+    <joint name="phi2" type="continuous">
+        <parent link="base_link"/>
+        <child link="wheel_right"/>
+        <origin xyz="${platform_length/2 - wheel_radius/2} ${platform_width/2 + wheel_width/2} ${platform_height/2 + wheel_radius/2}" rpy="${pi/2} 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+
+    <joint name="phi" type="continuous">
+        <parent link="base_link"/>
+        <child link="wheel_left"/>
+        <origin xyz="${platform_length/2 - wheel_radius/2} ${-platform_width/2 - wheel_width/2} ${platform_height/2 + wheel_radius/2}" rpy="${pi/2} 0 0"/>
+        <axis xyz="0 0 1"/>
+    </joint>
+
+
+    </robot>
