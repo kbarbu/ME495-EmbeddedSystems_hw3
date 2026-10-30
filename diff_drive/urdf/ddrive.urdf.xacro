@@ -4,6 +4,7 @@
     <xacro:arg name="config" default="physical.yaml"/>
     <xacro:property name="yaml_file" value="$(find diff_drive)/config/$(arg config)" />
     <xacro:include filename="$(find diff_drive)/urdf/macros.xacro"/>
+    <xacro:arg name="gazebo" default="false"/>
 
     <!-- load values from yaml file which are stored in a dictionary called props-->
     <xacro:property name="props" value="${xacro.load_yaml(yaml_file)['/**']['ros__parameters']}" />
@@ -15,6 +16,7 @@
     <xacro:property name="wheel_radius"  value="${props['wheel_radius']}" />
     <xacro:property name="wheel_width"  value="${props['wheel_width']}" />
     <xacro:property name="caster_radius"  value="${props['caster_radius']}" />
+    <xacro:property name="platform_mass"  value="${props['platform_mass']}" />
 
     <material name="red">
         <color rgba="0.8118 0.0824 0.2157 1"/>
@@ -37,22 +39,28 @@
                 <box size="${platform_length} ${platform_width} ${platform_height}"/>
             </geometry>
         </collision>
+        <inertial>
+            <origin xyz="0 0 ${wheel_radius/2 + platform_height/2}"/>
+            <mass value="${platform_mass}"/>
+            <inertia ixx="${platform_mass/12.0 * (platform_width**2 + platform_height**2)}" iyy="${platform_mass/12.0 * (platform_length**2 + platform_height**2)}" izz="${platform_mass/12.0 * (platform_length**2 + platform_width**2)}" ixy="0.0" ixz="0.0" iyz="0.0" />
+        </inertial>
+
     </link>
 
     <link name="wheel_left">
-        <xacro:cylinder radius="${wheel_radius}" length="${wheel_width}" color="gray"/>
+        <xacro:cylinder radius="${wheel_radius}" length="${wheel_width}" color="gray" mass="${platform_mass / 4.0}"/>
     </link>
 
     <link name="wheel_right">
-        <xacro:cylinder radius="${wheel_radius}" length="${wheel_width}" color="gray"/>
+        <xacro:cylinder radius="${wheel_radius}" length="${wheel_width}" color="gray" mass="${platform_mass / 4.0}"/>
     </link>
 
     <link name="caster_top">
-        <xacro:sphere radius="${caster_radius}" color="gray"/>
+        <xacro:sphere radius="${caster_radius}" color="gray" mass="${platform_mass / 40.0}"/>
     </link>
 
     <link name="caster_bottom">
-        <xacro:sphere radius="${caster_radius}" color="gray"/>
+        <xacro:sphere radius="${caster_radius}" color="gray" mass="${platform_mass / 40.0}"/>
     </link>
 
 
@@ -82,5 +90,8 @@
         <axis xyz="0 0 1"/>
     </joint>
 
+    <xacro:if value="$(arg gazebo)">
+    <xacro:include filename="$(find diff_drive)/urdf/ddrive.gazebo.xacro"/>
+    </xacro:if>
 
     </robot>

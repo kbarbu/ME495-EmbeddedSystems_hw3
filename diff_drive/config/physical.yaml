@@ -6,3 +6,4 @@
     wheel_radius: 1.0
     wheel_width: 0.25
     caster_radius: 0.25
+    platform_mass: 200.0
