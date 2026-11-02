@@ -92,8 +92,7 @@
           </geometry>
           <material>
             <script>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/asphalt plane/3/materials/scripts</uri>
-              <uri>https://fuel.gazebosim.org/1.0/openrobotics/models/asphalt plane/3/files/materials/textures</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Asphalt%20Plane</uri>
               <name>vrc/asphalt</name>
             </script>
           </material>
@@ -159,7 +158,7 @@
           <pose>0 0 -0.14999999999999999 0 0 0</pose>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/cardboard box/3/meshes/cardboard_box.dae</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Cardboard%20box/3/files/meshes/cardboard_box.dae</uri>
               <scale>1.2593189600000001 1.0074551679999999 0.75559137600000004</scale>
             </mesh>
           </geometry>
@@ -177,7 +176,7 @@
           <geometry>
             <mesh>
               <scale>0.10000000000000001 0.10000000000000001 0.10000000000000001</scale>
-              <uri>mesh/foldable_chair.dae</uri>
+              <uri>https://fuel.gazebosim.org/1.0/Abdurrahman/models/foldable_chair/tip/files/mesh/foldable_chair.dae</uri>
             </mesh>
           </geometry>
         </visual>
@@ -232,7 +231,7 @@
         <visual name='chassis_visual'>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/prius hybrid/3/meshes/Hybrid.obj</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Prius%20Hybrid/3/files/meshes/Hybrid.obj</uri>
               <scale>0.01 0.01 0.01</scale>
               <submesh>
                 <name>Hybrid</name>
@@ -244,7 +243,7 @@
         <visual name='interior_visual'>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/prius hybrid/3/meshes/Hybrid.obj</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Prius%20Hybrid/3/files/meshes/Hybrid.obj</uri>
               <scale>0.01 0.01 0.01</scale>
               <submesh>
                 <name>Hybrid_Interior</name>
@@ -256,7 +255,7 @@
         <visual name='windows_visual'>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/prius hybrid/3/meshes/Hybrid.obj</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Prius%20Hybrid/3/files/meshes/Hybrid.obj</uri>
               <scale>0.01 0.01 0.01</scale>
               <submesh>
                 <name>Hybrid_Windows</name>
@@ -440,7 +439,7 @@
           <pose>0 0 0 1.302101 0 0</pose>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/prius hybrid/3/meshes/Hybrid.obj</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Prius%20Hybrid/3/files/meshes/Hybrid.obj</uri>
               <scale>0.01 0.01 0.01</scale>
               <submesh>
                 <name>Steering_Wheel</name>
@@ -469,7 +468,7 @@
           <pose>0.040000000000000001 0 0 0 0 0</pose>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/prius hybrid/3/meshes/Hybrid.obj</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Prius%20Hybrid/3/files/meshes/Hybrid.obj</uri>
               <scale>0.01 0.01 0.01</scale>
               <submesh>
                 <name>Wheel_Front_Left_</name>
@@ -524,7 +523,7 @@
           <pose>0 0 0 0 0 0</pose>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/prius hybrid/3/meshes/Hybrid.obj</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Prius%20Hybrid/3/files/meshes/Hybrid.obj</uri>
               <scale>0.01 0.01 0.01</scale>
               <submesh>
                 <name>Wheel_Front_Right</name>
@@ -578,7 +577,7 @@
           <pose>0.040000000000000001 0 0 0 0 0</pose>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/prius hybrid/3/meshes/Hybrid.obj</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Prius%20Hybrid/3/files/meshes/Hybrid.obj</uri>
               <scale>0.01 0.01 0.01</scale>
               <submesh>
                 <name>Wheel_Front_Left_</name>
@@ -632,7 +631,7 @@
           <pose>-0.040000000000000001 0 0 0 0 0</pose>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/prius hybrid/3/meshes/Hybrid.obj</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Prius%20Hybrid/3/files/meshes/Hybrid.obj</uri>
               <scale>0.01 0.01 0.01</scale>
               <submesh>
                 <name>Wheel_Front_Right</name>
@@ -879,7 +878,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <uri>meshes/jersey_barrier.dae</uri>
+              <uri>model://Jersey Barrier/meshes/jersey_barrier.dae</uri>
             </mesh>
           </geometry>
         </visual>
@@ -997,7 +996,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <uri>meshes/jersey_barrier.dae</uri>
+              <uri>model://Jersey Barrier/meshes/jersey_barrier.dae</uri>
             </mesh>
           </geometry>
         </visual>
@@ -1101,7 +1100,7 @@
         <visual name='visual'>
           <geometry>
             <mesh>
-              <uri>meshes/jersey_barrier.dae</uri>
+              <uri>model://Jersey Barrier/meshes/jersey_barrier.dae</uri>
             </mesh>
           </geometry>
         </visual>
@@ -1241,7 +1240,7 @@
           <pose>0 0 -0.14999999999999999 0 0 0</pose>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/cardboard box/3/meshes/cardboard_box.dae</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Cardboard%20box/3/files/meshes/cardboard_box.dae</uri>
               <scale>1.2593189600000001 1.0074551679999999 0.75559137600000004</scale>
             </mesh>
           </geometry>
@@ -1292,7 +1291,7 @@
           <pose>0 0 -0.14999999999999999 0 0 0</pose>
           <geometry>
             <mesh>
-              <uri>file:///home/kbarbu/.gz/fuel/fuel.gazebosim.org/openrobotics/models/cardboard box/3/meshes/cardboard_box.dae</uri>
+              <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Cardboard%20box/3/files/meshes/cardboard_box.dae</uri>
               <scale>1.2593189600000001 1.0074551679999999 0.75559137600000004</scale>
             </mesh>
           </geometry>
