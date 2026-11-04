@@ -33,6 +33,8 @@ setup(
         ('share/' + package_name + '/launch', ['launch/ddrive_rviz.launch.xml']),
         ('share/' + package_name + '/worlds', ['worlds/ddrive.world.sdf']),
         *recursive_files('share/' + package_name, "models"),
+        *recursive_files('share/' + package_name, "worlds"),
+        *recursive_files('share/' + package_name, "launch"),
     ],
     package_data={'': ['py.typed']},
     install_requires=['setuptools'],

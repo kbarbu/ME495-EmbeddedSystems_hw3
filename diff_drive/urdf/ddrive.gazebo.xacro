@@ -1,0 +1,38 @@
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <gazebo>
+        <plugin name = "gz::sim::systems::DiffDrive" filename="gz-sim-diff-drive-system">
+            <left_joint>phi_l</left_joint>
+            <right_joint>phi_r</right_joint>
+            <wheel_separation>${platform_width + wheel_width}</wheel_separation>
+            <wheel_radius>${wheel_radius}</wheel_radius>
+            <!-- BEGIN_CITATION [] -->
+            <topic>cmd_vel</topic>
+            <odom_topic>odom</odom_topic>
+            <frame_id>odom</frame_id>
+            <child_frame_id>base_link</child_frame_id>
+            <!-- END_CITATION [] -->
+        </plugin>
+
+        <plugin name = "gz::sim::systems::JointStatePublisher" filename="gz-sim-joint-state-publisher-system"/>
+    </gazebo>
+
+    <gazebo reference="caster_top">
+        <mu1>0.0</mu1>
+        <mu2>0.0</mu2>
+    </gazebo>
+
+    <gazebo reference="caster_bottom">
+        <mu1>0.0</mu1>
+        <mu2>0.0</mu2>
+    </gazebo>
+
+    <gazebo reference="wheel_left">
+        <mu1>1.0</mu1>
+        <mu2>1.0</mu2>
+    </gazebo>
+
+    <gazebo reference="wheel_right">
+        <mu1>1.0</mu1>
+        <mu2>1.0</mu2>
+    </gazebo>
+</robot>
