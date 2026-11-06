@@ -1,4 +1,4 @@
-<!-- Launch the example world and spawn an example urdf file-->
+<!-- Launch the world and spawn in the diff_drive robot urdf file-->
 <launch>
     <arg name="use_gui" default="True" description="Run the gazebo gui" />
     <gz_server
