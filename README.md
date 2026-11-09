@@ -5,7 +5,7 @@ Simulates a differential-drive robot in Gazebo and connects it to ROS. A flip no
 
 ## Quickstart
 1. Use `ros2 launch diff_drive ddrive.launch.xml` to start gazebo and the robot simulation in rviz
-2. Use `ros2 launch diff_drive ddrive_rviz.launch.xml"` to start only the robot simulation in rviz. `view_only` is an argument and can be set to `true`(default is `false`) and controls if the joint_state_publisher_gui is active.
+2. Use `ros2 launch diff_drive ddrive_rviz.launch.xml` to start only the robot simulation in rviz. `view_only` is an argument and can be set to `true`(default is `false`) and controls if the joint_state_publisher_gui is active.
 3. Here is a video of the robot when flipping
 
    https://github.com/user-attachments/assets/ab119d39-c33a-4f9e-b946-f2b07ed62a15
