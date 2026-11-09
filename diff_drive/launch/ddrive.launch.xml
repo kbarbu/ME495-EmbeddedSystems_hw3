@@ -1,6 +1,5 @@
 <!-- Launch the world and spawn in the diff_drive robot urdf file-->
 <launch>
-    <arg name="use_gui" default="True" description="Run the gazebo gui" />
     <gz_server
         world_sdf_string="ddrive_world"
         world_sdf_file="$(find-pkg-share diff_drive)/worlds/ddrive.world.sdf"
@@ -30,5 +29,5 @@
 
     <node pkg="diff_drive" exec="flip" name="flip"/>
 
-  <executable cmd="gz sim -g" if="$(var use_gui)" on_exit="shutdown" />
+  <executable cmd="gz sim -g" on_exit="shutdown" />
 </launch>
