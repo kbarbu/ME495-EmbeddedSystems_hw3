@@ -1,3 +1,4 @@
+<!-- Launch rviz and spawn in the diff_drive robot urdf file-->
 <launch>
     <arg name="view_only" default="false" description="Controls if the joint_state_publisher_gui is active"/>
 

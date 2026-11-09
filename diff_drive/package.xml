@@ -3,11 +3,14 @@
 <package format="3">
   <name>diff_drive</name>
   <version>0.1.0</version>
-  <description>TODO: Package description</description>
+  <description>A simulated differential-drive robot that can flip</description>
   <maintainer email="karissabarbu2027@u.northwestern.edu">Karissa Barbu</maintainer>
   <license>GPLv3</license>
 
   <depend>rclpy</depend>
+  <!-- BEGIN_CITATION [11] -->
+  <depend>geometry_msgs</depend>
+  <!-- END_CITATION [11] -->
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
@@ -15,6 +18,15 @@
   <test_depend>ament_pep257</test_depend>
   <test_depend>ament_xmllint</test_depend>
   <test_depend>python3-pytest</test_depend>
+
+  <exec_depend>joint_state_publisher</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher_gui</exec_depend>
+  <exec_depend>ros2launch</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>xacro</exec_depend>
 
   <export>
     <build_type>ament_python</build_type>
