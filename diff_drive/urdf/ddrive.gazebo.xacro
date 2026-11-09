@@ -5,12 +5,12 @@
             <right_joint>phi_r</right_joint>
             <wheel_separation>${platform_width + wheel_width}</wheel_separation>
             <wheel_radius>${wheel_radius}</wheel_radius>
-            <!-- BEGIN_CITATION [] -->
+            <!-- BEGIN_CITATION [9] -->
             <topic>cmd_vel</topic>
             <odom_topic>odom</odom_topic>
             <frame_id>odom</frame_id>
             <child_frame_id>base_link</child_frame_id>
-            <!-- END_CITATION [] -->
+            <!-- END_CITATION [9] -->
         </plugin>
 
         <plugin name = "gz::sim::systems::JointStatePublisher" filename="gz-sim-joint-state-publisher-system"/>

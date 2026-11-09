@@ -1,0 +1,53 @@
+[1]
+https://en.wikipedia.org/wiki/List_of_moments_of_inertia
+Used on 10/29
+Used to calculate the moments of intertia that is in urdf/macros.xacro
+
+[2]
+https://sdformat.org/tutorials/specification/sdformat_urdf_extensions/
+Used on 10/29
+Used to get a better sense of what needed to be included in urdf/ddrive.gazebo.xacro
+
+[3]
+https://automaticaddison.com/how-to-load-a-urdf-file-into-gazebo-ros-2/
+Used on 10/29
+Used to get a better sense of what needed to be included in urdf/ddrive.gazebo.xacro
+
+[4]
+https://github.com/ros-controls/ros2_control_demos/blob/humble/example_9/description/gazebo/rrbot.gazebo.xacro
+Used on 11/3
+Used to get a better sense of what needed to be included in urdf/ddrive.gazebo.xacro
+
+[5]
+https://classic.gazebosim.org/tutorials/?tut=ros_urdf
+Used on 11/3
+Used to get a better sense of what needed to be included in urdf/ddrive.gazebo.xacro
+
+[6]
+https://gazebosim.org/docs/fortress/migrating_gazebo_classic_ros2_packages/
+Used on 11/3
+Used to get a better sense of what needed to be included in urdf/ddrive.gazebo.xacro
+
+[7]
+https://gazebosim.org/api/sim/10/classgz_1_1sim_1_1systems_1_1DiffDrive.html
+Used on 11/3
+Used to get a better sense of what needed to be included in urdf/ddrive.gazebo.xacro. 
+Provided more information about what the DiffDrive plugin needed
+
+[8]
+Marika Ragnartz (On 11/3): helped me understand what was needed in the gazebo xacro and 
+also mentioned that I shouldn't forget to add joint state publisher plugin
+
+[9]
+Claude Sonnet, Anthropic, 5.5 - High (Used on 11/3): asked to check if I was missing anything from my gazebo.xacro 
+and it suggested adding a few lines and removing lines I copied from urdf/ddrive.urdf.xacro (lines 2-19) 
+for importing the yaml file and the parameters
+
+[10]
+https://github.com/ros-controls/ros2_control_demos/blob/humble/example_9/package.xml
+Used on 11/9
+Provided examples of exec_depends that I used to modify package.xml
+
+[11]
+Claude Sonnet, Anthropic, 5.5 - High (Used on 11/9): asked to check my package.xml based on my existing code 
+to see what exec_depends or depends that I am missing (see [Partial] transcripts/Citation_11.png)
